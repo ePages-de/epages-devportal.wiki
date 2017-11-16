@@ -11,13 +11,13 @@ The front matter is obligatory for every post. You need to insert it at the begi
 - **date** Enter the date of the day the blogpost will be published in the following format: yyyy-dd-MM
 - **image** Enter the name of the image. More information: 
 - **category** Enter the key of the category that relates best to your post:
-  api-experience: API Experience;
-  coding: Coding;
-  events: Events;
-  language-and-localization: Language & Localization;
-  methods-and-tools: Methods & Tools;
-  on-the-job: On the job;
-  tech-stories: Tech Stories;
+  api-experience: API Experience   
+  coding: Coding  
+  events: Events  
+  language-and-localization: Language & Localization  
+  methods-and-tools: Methods & Tools  
+  on-the-job: On the job  
+  tech-stories: Tech Stories  
   techcomm-and-socialmedia: TechComm & Social Media 
 - **author** Enter your name in the following format: ["Your name"]. If there is more than one author, use the following format: ["Name 1", "Name 2"]
 
