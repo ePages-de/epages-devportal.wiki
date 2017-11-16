@@ -6,9 +6,17 @@ You can use Markdown to get a great formatted output in return of a plain text. 
 
 The front matter is obligatory for every post. You need to insert it at the begin of your post. It contains the following information: 
 
-- **layout** For every blogpost you need to enter "post"
-- **title**
-- **date**
-- **image**
-- **category**
-- **author**
+- **layout** For every blogpost you need to enter _post_
+- **title** Choose a meaningful and interest arising title
+- **date** Enter the date of the day the blogpost will be published in the following format: yyyy-dd-MM
+- **image** Enter the name of the image. More information: 
+- **category** Enter the key of the category that relates best to your post:
+  api-experience: API Experience
+  coding: Coding
+  events: Events
+  language-and-localization: Language & Localization
+  methods-and-tools: Methods & Tools
+  on-the-job: On the job
+  tech-stories: Tech Stories
+  techcomm-and-socialmedia: TechComm & Social Media 
+- **author** Enter your name in the following format: ["Your name"]. If there is more than one author, use the following format: ["Name 1", "Name 2"]
