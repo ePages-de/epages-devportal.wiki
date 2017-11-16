@@ -10,7 +10,7 @@ The front matter is obligatory for every post. You need to insert it at the begi
 - **title** Choose a meaningful and interest arising title
 - **date** Enter the date of the day the blogpost will be published in the following format: yyyy-dd-MM
 - **image** Enter the name of the image. More information: 
-- **category** Enter the key of the category that relates best to your post:
+- **category** Enter the key of the category that relates best to your post:  
   api-experience: API Experience   
   coding: Coding  
   events: Events  
