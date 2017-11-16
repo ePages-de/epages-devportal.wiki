@@ -20,3 +20,12 @@ The front matter is obligatory for every post. You need to insert it at the begi
   tech-stories: Tech Stories;
   techcomm-and-socialmedia: TechComm & Social Media 
 - **author** Enter your name in the following format: ["Your name"]. If there is more than one author, use the following format: ["Name 1", "Name 2"]
+
+```---
+layout: post
+title: Is the grass on the other side always greener?
+date: 2017-11-16
+header_image: greengrass.jpg
+category: on-the-job
+authors: ["Romy", "Christina"]
+---```
