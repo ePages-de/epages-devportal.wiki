@@ -98,18 +98,25 @@ Optionally you can decide how to align the image. The default setting is center.
 ```
 
 Optionally, you can define the alignment of the image (default setting is center),
+
 ```
 align="left|center|right"
 ```
+
 add a caption,
+
 ```
 caption="Text"
 ```
+
 enable the lightbox view
+
 ```
 lightbox
 ```
+
 and enable a circle view 
+
 ```
 circle
 ```
