@@ -7,7 +7,7 @@ The front matter is obligatory for every post. You need to insert it at the begi
 - **layout** For every blogpost you need to enter _post_
 - **title** Choose a meaningful and interest arising title
 - **date** Enter the date of the day the blogpost will be published in the following format: yyyy-MM-dd
-- **image** Enter the name of the image. More information: 
+- **header image** Enter the name of the image. More information: 
 - **category** Enter the key of the category that relates best to your post:  
   api-experience: API Experience   
   coding: Coding  
@@ -20,12 +20,16 @@ The front matter is obligatory for every post. You need to insert it at the begi
 - **tags** Enter tags, that relate to your post in the following format: ["tag1","tag2"]
 - **authors** Enter your name in the following format: ["Your name"]. If there is more than one author, use the following format: ["Name 1", "Name 2"]
 
+Optionally you can define the alignment of the header image:
+- **header image position** Define which part of the image is shown in the header of your post. The default setting is centered.
+
 ```
 ---
 layout: post
 title: How to write a blog post
 date: 2017-11-16
 header_image: best-blog-post-image-ever.jpg
+header_position: center|bottom|top
 category: techcomm-and-socialmedia
 tags: ["blogging"]
 authors: ["Birgit", "Christina"]
@@ -137,4 +141,5 @@ We support the implementation of YouTube videos.
 ```
 
 You can find the video id in the URL of the YouTube video after the v=.  
-The id of this video _https://www.youtube.com/watch?v=j-qMUo8_ChQ_ is _j-qMUo8_ChQ_.
+The id of the video https://www.youtube.com/watch?v=j-qMUo8_ChQ is _j-qMUo8_ChQ_.
+
