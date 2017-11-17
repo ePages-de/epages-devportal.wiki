@@ -35,8 +35,8 @@ authors: ["Romy", "Christina"]
 ### Headings
 
 Use ATX-style for headings. As the level one heading (# h1) is automatically used for the title of your post, use a level two heading (## h2) for your first heading.
-Exception: For interview blog posts, use level three headings (### h3) for the first heading. 
+Exception: For interview blog posts, use level three headings (### h3) for the first heading.   
 
-Level one heading (# h1): # This is a level one heading
-Level two heading (## h2): ## This is a level two heading
-Level three heading (### h3): ### This is a level three heading
+Level one heading (# h1): # This is a level one heading  
+Level two heading (## h2): ## This is a level two heading  
+Level three heading (### h3): ### This is a level three heading  
