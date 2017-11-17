@@ -79,14 +79,37 @@ Have a look at our awesome [Git repository](https://github.com/ePages-de/epages-
 
 We support three different types of images for different use cases:
 
-1. The **Lightbox image** is used for images with 100% width and a fixed height. If the readers wants to see the whole image, he can click on it.
+1. The **Lightbox image** is used for images with 100% width and a fixed height. If the reader wants to see the whole image, he can click on it.
 
 ```
 }% image_lightbox image="relative full path to the image" %{
 ```
 
-Optionally to can decide how to align the image. The default setting is center.
+Optionally you can decide how to align the image. The default setting is center.
 
 ```
 }% image_lightbox image="relative full path to the image" align="top|center|bottom" %{
 ``
+
+2. The **Custom image** is used to define the width of your image in percent.
+
+```
+}% image_custom image="relative full path to the image" width="5|10|15|20|25|30|35|40|45|50|100" %{
+```
+
+Optionally, you can define the alignment of the image (default setting is center),
+```
+align="left|center|right"
+```
+add a caption,
+```
+caption="Text"
+```
+enable the lightbox view
+```
+lightbox
+```
+and enable a circle view 
+```
+circle
+```
