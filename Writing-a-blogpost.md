@@ -24,11 +24,11 @@ The front matter is obligatory for every post. You need to insert it at the begi
 ```
 ---
 layout: post
-title: Is the grass on the other side always greener?
+title: How to write a blog post
 date: 2017-11-16
-header_image: greengrass.jpg
-category: on-the-job
-authors: ["Romy", "Christina"]
+header_image: best-blog-post-image-ever.jpg
+category: techcomm-and-socialmedia
+authors: ["Birgit", "Christina"]
 ---
 ```
 
@@ -55,4 +55,11 @@ Text after heading...
 
 ### Emojis
 
-If you want to use an emoji, open [Emojipedia](https://emojipedia.org/). Search for the emoji you want to use. Copy the emoji and paste it directly into your blog post. 
+If you want to use an emoji, open [Emojipedia](https://emojipedia.org/)or any other website with emojis. Search for the emoji you want to use. Copy the emoji and paste it directly into your blog post. 
+
+### Links
+
+Write your sentence naturally, then go back and wrap the most appropriate phrases with the link in the following format:
+```
+Have a look at our fantastic [epagesdevs blog](https://developer.epages.com/blog/)
+```
