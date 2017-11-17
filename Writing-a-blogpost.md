@@ -61,7 +61,7 @@ If you want to use an emoji, open [Emojipedia](https://emojipedia.org/)or any ot
 
 Write your sentence naturally, then go back and wrap the most appropriate phrases with the link. Do not title your links as "link" or "here".
 
-- For links to the ePages developer portal, use the relative link. The relative link start after _developer.epages.com_. For the example above this means instead of 
+- For links to the ePages developer portal, use the relative link. The relative link start after _developer.epages.com_. This means instead of 
 ```
 Have a look at our fantastic [epagesdevs blog](https://developer.epages.com/blog/)
 ``` 
@@ -70,4 +70,7 @@ you only use
 Have a look at our fantastic [epagesdevs blog](/blog/)
 ```
 
-- For external links, use the absolute link.
+- For external links, use the absolute link. To ensure that the link opens in a different window, use the following format
+```
+Have a look at our awesome [Git repository](https://github.com/ePages-de/epages-devblog){:target="_blank"}
+```
