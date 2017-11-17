@@ -74,3 +74,19 @@ Have a look at our fantastic [epagesdevs blog](/blog/)
 ```
 Have a look at our awesome [Git repository](https://github.com/ePages-de/epages-devblog){:target="_blank"}
 ```
+
+### Images
+
+We support three different types of images for different use cases:
+
+1. The **Lightbox image** is used for images with 100% width and a fixed height. If the readers wants to see the whole image, he can click on it.
+
+```
+}% image_lightbox image="relative full path to the image" %{
+```
+
+Optionally to can decide how to align the image. The default setting is center.
+
+```
+}% image_lightbox image="relative full path to the image" align="top|center|bottom" %{
+``
