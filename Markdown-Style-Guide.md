@@ -66,7 +66,8 @@ If you want to use an emoji, open [Emojipedia](https://emojipedia.org/) or any o
 Write your sentence naturally, then go back and wrap the most appropriate phrases with the link. Do not title your links as "link" or "here". Use the following format: ``` [text](link)``` .
 
 - For links to the ePages developer portal, use the relative link. The relative link start after _developer.epages.com_. This means instead of 
-j-qMUo8_ChQ
+
+```
 Have a look at our fantastic [epagesdevs blog](https://developer.epages.com/blog/)
 ``` 
 you only use
