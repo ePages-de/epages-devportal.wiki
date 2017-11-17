@@ -59,16 +59,13 @@ If you want to use an emoji, open [Emojipedia](https://emojipedia.org/)or any ot
 
 ### Links
 
-Write your sentence naturally, then go back and wrap the most appropriate phrases with the link in the following format:
+Write your sentence naturally, then go back and wrap the most appropriate phrases with the link. Do not title your links as "link" or "here".
 
+- For links to the ePages developer portal, use the relative link. The relative link start after _developer.epages.com_. For the example above this means instead of 
 ```
 Have a look at our fantastic [epagesdevs blog](https://developer.epages.com/blog/)
-```
-
-Do not title your links as "link" or "here".
-
-- For links to the ePages developer portal, use the relative link. The relative link start after _developer.epages.com_. For the example above this means: 
-
+``` 
+you only use
 ```
 Have a look at our fantastic [epagesdevs blog](/blog/)
 ```
