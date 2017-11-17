@@ -19,7 +19,7 @@ The front matter is obligatory for every post. You need to insert it at the begi
   on-the-job: On the job  
   tech-stories: Tech Stories  
   techcomm-and-socialmedia: TechComm & Social Media 
-- **author** Enter your name in the following format: ["Your name"]. If there is more than one author, use the following format: ["Name 1", "Name 2"]
+- **authors** Enter your name in the following format: ["Your name"]. If there is more than one author, use the following format: ["Name 1", "Name 2"]
 
 ```
 ---
@@ -71,6 +71,7 @@ Have a look at our fantastic [epagesdevs blog](/blog/)
 ```
 
 - For external links, use the absolute link. To ensure that the link opens in a different window, use the following format
+
 ```
 Have a look at our awesome [Git repository](https://github.com/ePages-de/epages-devblog){:target="_blank"}
 ```
@@ -89,7 +90,7 @@ Optionally you can decide how to align the image. The default setting is center.
 
 ```
 }% image_lightbox image="relative full path to the image" align="top|center|bottom" %{
-``
+```
 
 2. The **Custom image** is used to define the width of your image in percent.
 
