@@ -1,8 +1,6 @@
-## Markdown Style Guide
-
 You can use Markdown to get a great formatted output in return of a plain text. To ensure a simple and consistent syntax, stick to the following guidelines.
 
-### Front Matter
+## Front Matter
 
 The front matter is obligatory for every post. You need to insert it at the begin of your post. It contains the following information: 
 
@@ -19,6 +17,7 @@ The front matter is obligatory for every post. You need to insert it at the begi
   on-the-job: On the job  
   tech-stories: Tech Stories  
   techcomm-and-socialmedia: TechComm & Social Media 
+- **tags** Enter tags, that relate to your post in the following format: ["tag1","tag2"]
 - **authors** Enter your name in the following format: ["Your name"]. If there is more than one author, use the following format: ["Name 1", "Name 2"]
 
 ```
@@ -28,11 +27,12 @@ title: How to write a blog post
 date: 2017-11-16
 header_image: best-blog-post-image-ever.jpg
 category: techcomm-and-socialmedia
+tags: ["blogging"]
 authors: ["Birgit", "Christina"]
 ---
 ```
 
-### Headings
+## Headings
 
 Use ATX-style for headings. As the level one heading (# h1) is automatically used for the title of your post, use a level two heading (## h2) for your first heading.
 Exception: For interview blog posts, use level three headings (### h3) for the first heading.   
@@ -53,13 +53,13 @@ Use a spacing before and after a heading
 Text after heading...
 ```
 
-### Emojis
+## Emojis
 
 If you want to use an emoji, open [Emojipedia](https://emojipedia.org/)or any other website with emojis. Search for the emoji you want to use. Copy the emoji and paste it directly into your blog post. 
 
-### Links
+## Links
 
-Write your sentence naturally, then go back and wrap the most appropriate phrases with the link. Do not title your links as "link" or "here".
+Write your sentence naturally, then go back and wrap the most appropriate phrases with the link. Do not title your links as "link" or "here". Use the following format: [text](link).
 
 - For links to the ePages developer portal, use the relative link. The relative link start after _developer.epages.com_. This means instead of 
 ```
@@ -76,7 +76,7 @@ Have a look at our fantastic [epagesdevs blog](/blog/)
 Have a look at our awesome [Git repository](https://github.com/ePages-de/epages-devblog){:target="_blank"}
 ```
 
-### Images
+## Images
 
 We support three different types of images for different use cases:
 
@@ -116,8 +116,25 @@ enable the lightbox view
 lightbox
 ```
 
-and enable a circle view 
+and enable a circle view (e.g. for avatar images)
 
 ```
 circle
 ```
+
+3. The **Markdown image** that is always shown 100%. Do only use this type in rare cases, as the size is not adjustable and the image might fill the whole screen.
+
+```
+![Alternative text](full relative path)
+```
+
+## Videos
+
+We support the implementation of YouTube videos.
+
+```
+}% youtube_video video_id="XYZ" width="560" height="3|5" %{
+```
+
+You can find the video id in the URL of the YouTube video after the v=.  
+The id of this video _https://www.youtube.com/watch?v=j-qMUo8_ChQ_ is _j-qMUo8_ChQ_.
