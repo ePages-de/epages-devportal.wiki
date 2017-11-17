@@ -20,7 +20,7 @@ The front matter is obligatory for every post. You need to insert it at the begi
 - **tags** Enter tags, that relate to your post in the following format: ["tag1","tag2"]
 - **authors** Enter your name in the following format: ["Your name"]. If there is more than one author, use the following format: ["Name 1", "Name 2"]
 
-Optionally you can define the alignment of the header image:
+Optionally, you can define the alignment of the header image:
 - **header image position** Define which part of the image is shown in the header of your post. The default setting is centered.
 
 ```
@@ -91,7 +91,7 @@ We support three different types of images for different use cases:
 }% image_lightbox image="relative full path to the image" %{
 ```
 
-Optionally you can decide how to align the image. The default setting is center.
+Optionally, you can decide how to align the image. The default setting is center.
 
 ```
 }% image_lightbox image="relative full path to the image" align="top|center|bottom" %{
