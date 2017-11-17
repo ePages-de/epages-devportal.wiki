@@ -42,4 +42,13 @@ Level one heading (# h1):
 Level two heading (## h2):   
 ## This is a level two heading  
 Level three heading (### h3):   
-### This is a level three heading  
+### This is a level three heading    
+
+Use a spacing before and after a heading
+```
+... text before heading.
+
+## Heading 2
+
+Text after heading...
+```
