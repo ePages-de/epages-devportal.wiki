@@ -88,19 +88,19 @@ We support three different types of images for different use cases:
 1. The **Lightbox image** is used for images with 100% width and a fixed height. If the reader wants to see the whole image, he can click on it.
 
 ```
-}% image_lightbox image="relative full path to the image" %{
+{% image_lightbox image="relative full path to the image" %}
 ```
 
 Optionally, you can decide how to align the image. The default setting is center.
 
 ```
-}% image_lightbox image="relative full path to the image" align="top|center|bottom" %{
+{% image_lightbox image="relative full path to the image" align="top|center|bottom" %}
 ```
 
 2. The **Custom image** is used to define the width of your image in percent.
 
 ```
-}% image_custom image="relative full path to the image" width="5|10|15|20|25|30|35|40|45|50|100" %{
+{% image_custom image="relative full path to the image" width="5|10|15|20|25|30|35|40|45|50|100" %}
 ```
 
 Optionally, you can define the alignment of the image (default setting is center),
@@ -138,7 +138,7 @@ circle
 We support the implementation of YouTube videos.
 
 ```
-}% youtube_video video_id="XYZ" width="560" height="3|5" %{
+{% youtube_video video_id="XYZ" width="560" height="3|5" %}
 ```
 
 You can find the video id in the URL of the YouTube video after the v=.  
