@@ -67,10 +67,6 @@ This is the second sentence.
 This is the third sentence.
 ```
 
-## Emojis
-
-If you want to use an emoji, open [Emojipedia](https://emojipedia.org/) or any other website with emojis. Search for the emoji you want to use. Copy the emoji and paste it directly into your blog post. 
-
 ## Links
 
 Write your sentence naturally, then go back and wrap the most appropriate phrases with the link. Do not title your links as "link" or "here". Use the following format: ``` [text](link)``` .
@@ -145,6 +141,57 @@ circle
 ![Alternative text](full relative path)
 ```
 
+## Inline code
+
+Backticks ` designate inline code. Use them for short code quotations and technical keys.
+
+```
+Use one of the HTTP request types `GET`, `POST`, `PULL`, or `PUT`
+```
+
+Use one of the HTTP request types `GET`, `POST`, `PULL`, or `PUT`
+
+## Code blocks
+
+For code quotations longer than a single line, use a code block. Explicitly declare the language.
+
+```
+{% highlight json %}
+{
+  "message": "Bad Request",
+  "status": 400
+}
+{% endhighlight %}
+```
+
+```
+{% highlight ruby %}
+# some syntax highlighted Ruby code
+module MyModule
+  class MyClass
+    def initialize(name)
+      @name = name
+    end
+  end
+end
+{% endhighlight %}
+```
+
+## Embedded Tweets
+
+If you want to include a Tweet in your blogpost, enter the following code right after the Front Matter:
+
+```
+<style>
+
+.twitter-tweet {
+  margin: auto;
+}
+</style>
+```
+
+Afterwards, you can simply copy the link that is provided from Twitter to embed the tweet at the required position.
+
 ## Videos
 
 We support the implementation of YouTube videos.
@@ -183,3 +230,17 @@ We support two different types of lists:
 * This is the first list item
 * This is the second list item
 * This is the third list item
+
+## Emojis
+
+If you want to use an emoji, open [Emojipedia](https://emojipedia.org/) or any other website with emojis. Search for the emoji you want to use. Copy the emoji and paste it directly into your blog post. 
+
+## Highlighting
+
+You can highlight parts of your texts using 
+
+**bold** `**bold**`  
+
+or  
+
+_italics_ `_italics_`
