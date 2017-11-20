@@ -57,6 +57,16 @@ Use a spacing before and after a heading
 Text after heading...
 ```
 
+## Text structure
+
+Keep headings and sentences short for a readable and portable source text. Use one sentence per line.
+
+```
+This is the first sentence.
+This is the second sentence.
+This is the third sentence.
+```
+
 ## Emojis
 
 If you want to use an emoji, open [Emojipedia](https://emojipedia.org/) or any other website with emojis. Search for the emoji you want to use. Copy the emoji and paste it directly into your blog post. 
@@ -81,7 +91,7 @@ Have a look at our fantastic [epagesdevs blog](/blog/)
 Have a look at our awesome [Git repository](https://github.com/ePages-de/epages-devblog){:target="_blank"}
 ```
 
-**Note:** We do not support variables for the links as the tests don`t cover this format.
+**Note:** We do not support variables for the links as the tests don't cover this format.
 
 ## Images
 
@@ -146,3 +156,30 @@ We support the implementation of YouTube videos.
 You can find the video id in the URL of the YouTube video after the v=.  
 The id of the video https://www.youtube.com/watch?v=j-qMUo8_ChQ is _j-qMUo8_ChQ_.
 
+## Lists
+
+We support two different types of lists:
+
+**Fully numbered lists** 
+
+```
+1. First list item
+2. Second list item
+3. Third list item
+```
+
+1. This is the first list item
+2. This is the second list item
+3. This is the third list item
+
+**Unordered lists**
+
+```
+* First list item
+* Second list item
+* Third list item 
+```
+
+* This is the first list item
+* This is the second list item
+* This is the third list item
