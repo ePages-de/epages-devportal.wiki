@@ -4,7 +4,7 @@ Every blog post needs a header image to catch the readers attention.
 
 * Choose an image that is connected to your topic.
 * If possible, take an image that is made by you (especially for posts about conferences or events).
-* If you do not use your own image, take a **free** stock image from e.g. https://www.pexels.com/ or https://pixabay.com/. This way we avoid copyright issues. 
+* If you do not use your own image, take a **free** stock image, e.g. from https://www.pexels.com/ or https://pixabay.com/. This way we avoid copyright issues. 
 
 ## How to edit your header image
 
