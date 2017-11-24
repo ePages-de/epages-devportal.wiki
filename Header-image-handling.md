@@ -1,4 +1,4 @@
-Every blog post needs a header image. 
+Every blog post needs a header image to catch the readers attention. 
 
 ## How to choose your header image 
 
@@ -8,7 +8,7 @@ Every blog post needs a header image.
 
 ## How to edit your header image
 
-To ensure a consistent and clear structure, every header image needs to have the same size which is **1700:850**.
+To ensure a consistent and clear structure, every header image needs to have the same size which is **1700x850**.
 
 * If you work with [Pexels](https://www.pexels.com/) use the custom size to directly download your chosen image in this size.
 
@@ -16,7 +16,10 @@ To ensure a consistent and clear structure, every header image needs to have the
 
 * If you work with [Pixabay](https://pixabay.com/) you need to cut the image manually. The [required steps](https://epages.atlassian.net/wiki/spaces/TW/pages/109871171/Editing+blog+header+images) are explained in Confluence.
 
-
 ## Where to save your header image
+
+* All header images are saved in one file which is located in `/assets/img/pages/blog/headers`. 
+
+* Choose a meaningful title for your header image. Do only use lower case for the title. If you use more than one word for your title, separate the words with a `-`.
 
 
