@@ -11,11 +11,16 @@ $ git clone git@github.com:ePages-de/epages-devblog.git
 
 **Everytime you write a blog post:**  
 
-1. Enter the folder
+1. Name your file according to the following structure: `YYYY-MM-DD-the-title-of-your-post.md`  
+For example: 2017-09-12-five-compelling-reasons-why-you-should-care-about-terminology.md   
+**Note**: Use the date, the post will be published, NOT the date you started writing.
+2. Save your file in `/posts/2017/`.
+
+3. Enter the folder
 ```
 $ cd epages-devblog
 ```
-2. Run the folder with `$ docker-compose up`.  
+4. Run the folder with `$ docker-compose up`.  
 --> Using this virtual machine, you do not have to install Ruby, Jekyll or anything else yourself.
 
-3. Go to `http://localhost:4000/` to preview your blogpost. To speed everything up, only the blog post of the previous and the current month as well as the index page were built. 
+5. Go to `http://localhost:4000/` to preview your blogpost. To speed everything up, only the blog post of the previous and the current month as well as the index page were built. 
