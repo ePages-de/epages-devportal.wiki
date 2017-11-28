@@ -13,9 +13,9 @@ Make sure that the size of the header image is 1700:850.
 Make sure that the image is stored in `/assets/img/pages/blog/headers` and is correctly linked in the layout of the post.
 
 * **Date of post publication**  
-Make sure that the date of the post (mentioned in the layout) as well as the date in the file name match.
+Make sure that the date of the post (mentioned in the front matter) as well as the date in the file name match.
 The date should be the publication date for the post, not the date of creation.
-When changing the publication date, due to postponements, make sure that both, the date in the layout as well as the filename, will be changed.
+When changing the publication date, due to postponements, make sure that both, the date in the front matter as well as the filename, will be changed.
 
 * **Category**  
 Make sure that the category in the layout of the post is assigned correctly.
