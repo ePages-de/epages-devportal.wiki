@@ -8,7 +8,7 @@ There are some changes compared to the old wiki. So, read it carefully to ensure
 Explains the first required steps. Get information about e.g. Docker, how to render your post and where to store it.  
 
 [Markdown Style Guide](https://github.com/ePages-de/epages-devblog/wiki/Markdown-Style-Guide)     
-Gives general information about how to write in Markdown. Shows possible features and ways to implement e.g. images, videos and tweets.
+Gives information about how to write in Markdown. Shows possible features and ways to implement e.g. images, videos and tweets.
 
 [Image handling](https://github.com/ePages-de/epages-devblog/wiki/Image-handling)  
 Explains how to choose images, how to edit and where to store them.
