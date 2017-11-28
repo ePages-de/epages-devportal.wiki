@@ -7,7 +7,7 @@ The front matter is obligatory for every post. You need to insert it at the begi
 - **layout** For every blogpost you need to enter _post_
 - **title** Choose a meaningful and interest arising title
 - **date** Enter the date of the day the blogpost will be published in the following format: yyyy-MM-dd
-- **header_image** Enter the name of the image. Take into account the information concerning [header image handling](https://github.com/ePages-de/epages-devblog/wiki/Header-image-handling)
+- **header_image** Enter the name of the image. Take into account the information concerning [image handling](https://github.com/ePages-de/epages-devblog/wiki/Image-handling)
 - **category** Enter the key of the category that relates best to your post:  
   api-experience: API Experience   
   coding: Coding  
