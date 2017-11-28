@@ -10,7 +10,7 @@ Explains the first required steps. Get information about e.g. Docker, how to ren
 [Markdown Style Guide](https://github.com/ePages-de/epages-devblog/wiki/Markdown-Style-Guide)     
 Gives general information about how to write in Markdown. Shows possible features and ways to implement e.g. images, videos and tweets.
 
-[Header image handling](https://github.com/ePages-de/epages-devblog/wiki/Header-image-handling)  
+[Image handling](https://github.com/ePages-de/epages-devblog/wiki/Image-handling)  
 Explains how to choose your header image, how to edit and where to store it.
 
 [Beginners guide](https://github.com/ePages-de/epages-devblog/wiki/Beginners-Guide)  
