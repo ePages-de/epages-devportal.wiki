@@ -3,7 +3,7 @@ Make sure that the PR is branched from the develop (if in doubt, ask the request
 
 * **SEO-friendly title**  
 Analyze the blog post title for SEO-friendliness.
-Use this blog post Headline Analyzer.
+Use this [Headline Analyzer](https://coschedule.com/headline-analyzer).
 In the best case, the post will have a green headline score. If not, try to come up with a better solution
 
 * **Correct size of header image**  
