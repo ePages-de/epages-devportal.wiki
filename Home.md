@@ -11,7 +11,7 @@ Explains the first required steps. Get information about e.g. Docker, how to ren
 Gives general information about how to write in Markdown. Shows possible features and ways to implement e.g. images, videos and tweets.
 
 [Image handling](https://github.com/ePages-de/epages-devblog/wiki/Image-handling)  
-Explains how to choose your header image, how to edit and where to store it.
+Explains how to choose images, how to edit and where to store them.
 
 [Beginners guide](https://github.com/ePages-de/epages-devblog/wiki/Beginners-Guide)  
 Explains the usage of Jekyll for bloggers, who are not used to write in Markdown.
