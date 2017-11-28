@@ -28,6 +28,12 @@ To ensure a consistent and clear structure, every header image needs to have the
 
 Posts, especially those long once, can look tedious and boring without graphical content. But using images randomly is just as dangerous. Images of generic people or scenery are treated as “fillers” and instantly ignored. So do only use images if they have a purpose.
 
+### Where to store images
+
+* All header images are saved in one file which is located in `/assets/img/pages/blog/images`. 
+
+* Choose a meaningful title for your image. Do only use lower case for the title. If you use more than one word for your title, separate the words with a `-`.
+
 ### How to add images
 
 We support three different types of images for different use cases:
@@ -79,9 +85,3 @@ circle
 ```
 ![Alternative text](full relative path)
 ```
-
-### Where to store images
-
-* All header images are saved in one file which is located in `/assets/img/pages/blog/images`. 
-
-* Choose a meaningful title for your image. Do only use lower case for the title. If you use more than one word for your title, separate the words with a `-`.
