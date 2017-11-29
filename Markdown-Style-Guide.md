@@ -181,18 +181,13 @@ end
 
 ## Embedded Tweets
 
-If you want to include a Tweet in your blogpost, enter the following code right after the Front Matter:
+If you want to include a Tweet in your blogpost enter
 
-```
-<style>
+`{% twitter absolute link %}`
 
-.twitter-tweet {
-  margin: auto;
-}
-</style>
-```
+You receive the absolute link by clicking at a tweet. Use the related URL as absolute link. Thus it could look like this: 
 
-Afterwards, you can simply copy the link that is provided from Twitter to embed the tweet at the required position.
+`{% twitter https://twitter.com/epagesdevs/status/932579736953544704 %}`
 
 ## Videos
 
