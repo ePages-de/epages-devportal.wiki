@@ -85,12 +85,15 @@ Apart from that, you can use emojiis.
 
 ### Metadata field section
 
-To ensure a consistent layout, you need to add the following metadata: 
+To ensure a consistent layout, you need to add metadata. 
+
+1. Click _New metadata field_ 
+2. Enter the bold part of the following list in the first small textbox instead of _New field_. Enter the the related text in the second larger textbox. Add _New metadata field_ for every list item:
 
 - **layout** For every blogpost you need to enter _post_
 - **date** Choose the day the blogpost will be published
 - **header_image** Enter the name of the image. Take into account the information concerning [header image handling](https://github.com/ePages-de/epages-devblog/wiki/Header-image-handling)
-- **category** Enter the key of the category that relates best to your post:  
+- **category** Enter the key of the category that relates best to your post. Choose only ONE category:  
   api-experience: API Experience   
   coding: Coding  
   events: Events  
