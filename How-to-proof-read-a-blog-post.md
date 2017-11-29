@@ -1,3 +1,5 @@
+When proof-reading a blog post, consider the following aspects:
+
 * **Pull Request to `develop`**  
 Make sure that the PR is branched from the develop (if in doubt, ask the requester) and made to the develop.
 
