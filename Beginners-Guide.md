@@ -88,9 +88,7 @@ Apart from that, you can use emojiis.
 To ensure a consistent layout, you need to add metadata. 
 
 1. Click _New metadata field_ 
-2. Enter the bold part of the following list in the first small textbox instead of _New field_. Enter the the related text in the second larger textbox. Add _New metadata field_ for every list item. For example: 
-
-![](https://github.com/ePages-de/epages-devblog/blob/develop/resources/metafield_example_docs.png)
+2. Enter the bold part of the following list in the first small textbox instead of _New field_. Enter the the related text in the second larger textbox. Add _New metadata field_ for every list item. 
 
 - **layout** For every blogpost you need to enter _post_
 - **date** Choose the day the blogpost will be published
@@ -110,3 +108,7 @@ To ensure a consistent layout, you need to add metadata.
 Optionally, you can adjust the header image:
 - **header_position** Define which part of the image is shown in the header of your post. The default setting is center but you can also choose bottom or top.
 - **header_overlay** If you chose a light image, the white title is hard to read. Thus, you can darken the header image by adding _true_.
+
+Here's an example of a metadata field: 
+
+![](https://github.com/ePages-de/epages-devblog/blob/develop/resources/metafield_example_docs.png)
