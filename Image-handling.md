@@ -14,7 +14,7 @@ To ensure a consistent and clear structure, every header image needs to have the
 
 * If you work with [Pexels](https://www.pexels.com/) use the custom size to directly download your chosen image in this size.
 
-![](https://github.com/ePages-de/epages-devblog/blob/develop/resources/pexels_example.png)
+![](https://github.com/ePages-de/epages-devblog/blob/develop/resources/pexels_example_custom_size.png)
 
 * If you work with [Pixabay](https://pixabay.com/) you need to cut the image manually. The [required steps](https://epages.atlassian.net/wiki/spaces/TW/pages/109871171/Editing+blog+header+images) are explained in Confluence.
 
