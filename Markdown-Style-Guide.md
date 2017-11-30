@@ -89,7 +89,7 @@ Have a look at our fantastic [epagesdevs blog](/blog/)
 Have a look at our awesome [Git repository](https://github.com/ePages-de/epages-devblog){:target="_blank"}
 ```
 
-**Note:** We do not support variables for the links as the tests don't cover this format.
+**Note:** We do not support reference-style links as the tests don't cover this format.
 
 ## Images
 
