@@ -25,4 +25,26 @@ $ cd epages-devblog
 
 5. Go to `http://localhost:4000/` to preview your blogpost. To speed everything up, only the blog post of the previous and the current month as well as the index page were built. 
 
-6. Make a pull request on the **develop** branch. 
+6. Check if your post passes all tests by using
+
+```
+$ rake test
+```
+If you only want to check single parts of your post, you can use one of the following commands: 
+
+To check links or the HTML site, use
+```
+$ rake test_html
+```
+
+To check the front matter, use
+```
+$ rake test_posts
+```
+
+To check your file name, use
+```
+$ rake test_files
+```
+
+7. After your post passed all tests, make a pull request on the **develop** branch. 
