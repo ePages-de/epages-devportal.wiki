@@ -109,3 +109,4 @@ Optionally, you can adjust the header image:
 - **header_position** Define which part of the image is shown in the header of your post. The default setting is center but you can also choose bottom or top.
 - **header_overlay** If you chose a light image, the white title is hard to read. Thus, you can darken the header image by adding _true_.
 
+![](https://github.com/ePages-de/epages-devblog/blob/develop/resources/metafield_example_docs.png)
