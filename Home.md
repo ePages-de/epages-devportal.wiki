@@ -2,7 +2,7 @@ Welcome to the new epages-devblog wiki!
 
 There are some changes compared to the old wiki. So, read it carefully to ensure a nice writing process and an easy deployment. 
 
-## For Bloggers
+The wiki includes the following pages:
 
 [Getting started](https://github.com/ePages-de/epages-devblog/wiki/Getting-started)  
 Explains the first required steps. Get information about e.g. Docker, how to render your post and where to store it.  
