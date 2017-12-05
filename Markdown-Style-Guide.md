@@ -189,6 +189,8 @@ You receive the absolute link by clicking at a tweet. Use the related URL as abs
 
 `{% twitter https://twitter.com/epagesdevs/status/932579736953544704 %}`
 
+**Note:** This is the only supported format to embed tweets. We do not support the old format any more!
+
 ## Videos
 
 We support the implementation of YouTube videos.
