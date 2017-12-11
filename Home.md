@@ -4,6 +4,8 @@ There are some changes compared to the old wiki. So, read it carefully to ensure
 
 The wiki includes the following pages:
 
+## For Bloggers
+
 [Getting started](https://github.com/ePages-de/epages-devblog/wiki/Getting-started)  
 Explains the first required steps. Get information about e.g. Docker, how to render your post and where to store it.  
 
@@ -19,3 +21,7 @@ Gives information about what to keep in mind when proof-reading a blog post.
 [Beginners guide](https://github.com/ePages-de/epages-devblog/wiki/Beginners-Guide)  
 Explains the usage of Jekyll for bloggers, who are not used to write in Markdown.
 
+## For Admins
+
+[Creating releases](https://github.com/ePages-de/epages-devblog/wiki/Creating-releases)  
+Explains how to create a release.
