@@ -26,6 +26,8 @@ The most typical one for us is the second one. Create the title of the new relea
 
 3. Go to the _release_ tab.
 
+![](https://github.com/ePages-de/epages-devblog/blob/develop/resources/release_area_example.png)
+
 4. Click on "_Draft a new release_"
 
    - Take the release title as Tag version
