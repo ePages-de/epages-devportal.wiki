@@ -23,5 +23,8 @@ Explains the usage of Jekyll for bloggers, who are not used to write in Markdown
 
 ## For Admins
 
+[How to deploy live](https://github.com/ePages-de/epages-devblog/wiki/How-to-deploy-live)  
+Gives information about how to deploy a blog post.
+
 [Creating releases](https://github.com/ePages-de/epages-devblog/wiki/Creating-releases)  
 Explains how to create a release.
