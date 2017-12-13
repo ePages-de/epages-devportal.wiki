@@ -23,6 +23,17 @@ $ cd epages-devblog
 4. Run the folder with `$ docker-compose up`.  
 --> Using this virtual machine, you do not have to install Ruby, Jekyll or anything else yourself.
 
+If Docker doesn't work and it's not yet opened, enter
+
+```
+$ docker-compose up -d
+```
+Otherwise just enter: 
+```
+$ docker-compose exec --privileged jekyll rake test
+$ docker-compose down
+```
+
 5. Go to `http://localhost:4000/` to preview your blogpost. To speed everything up, only the blog post of the previous and the current month were built. 
 
 When you already edited the date in the front matter according to the future publication date, you need to run 
