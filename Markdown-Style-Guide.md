@@ -54,7 +54,7 @@ header_image: best-blog-post-image-ever.jpg
 header_position: bottom
 header_overlay: true
 category: techcomm-and-socialmedia
-tags: ["blogging"]
+tags: ["agile"]
 authors: ["Birgit", "Christina"]
 ---
 ```
