@@ -40,7 +40,7 @@ The most typical one for us is the second one. Create the title of the new relea
 
    - Take the PR title as Tag version
    - Choose @master as your target
-   - Adapt your title to the following structure: Release _Title of your release_, e.g. Release v1.2.3
-   - Copy your change list from the comment section of your pull request and paste it into the description section
+   - Adapt your title to the following structure: Release _Title of the PR_, e.g. Release v1.2.3
+   - Copy your change list from the comment section of your PR and paste it into the description section
 
 7. Press "_Publish release_"
