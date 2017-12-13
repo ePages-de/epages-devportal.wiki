@@ -19,8 +19,8 @@ The most typical one for us is the second one. Create the title of the new relea
 1. Make a new pull request on the repo.   
    **Note**: Choose _develop_ as base and compare to _your current sprint branch_. 
    
-   - Create the title of the new release as mentioned above
-   - Use the comment section to enter a list of the release-related changes
+   - Create the title as mentioned above
+   - Use the comment section to enter a list of the related changes
 
 2. Merge the pull request (either by Unai M., Unai A., Christoph or Birgit)
 
@@ -38,7 +38,7 @@ The most typical one for us is the second one. Create the title of the new relea
 
 6. Click on "_Draft a new release_"
 
-   - Take the release title as Tag version
+   - Take the PR title as Tag version
    - Choose @master as your target
    - Adapt your title to the following structure: Release _Title of your release_, e.g. Release v1.2.3
    - Copy your change list from the comment section of your pull request and paste it into the description section
