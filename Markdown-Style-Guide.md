@@ -19,26 +19,25 @@ The front matter is obligatory for every post. You need to insert it at the begi
   techcomm-and-socialmedia: TechComm & Social Media 
 - **tags** Enter tags, that relate to your post in the following format: ["tag1","tag2"]  
   Every post is unique and can require it's own or special tags. But here is a list of possible tags, to give you a rough idea of how to choose them:
-  - Microservice
-  - API   
-  - REST   
-  - Docker  
-  - Agile   
-  - Scrum   
-  - Localization  
-  - UX  
-  - Design  
-  - Ruby  
-  - Rails  
-  - Javascript  
-  - Java  
-  - Nodejs
-  - Reactjs  
-  - Webpack  
-  - Gradle  
-  - Ansible  
-  - Springboot  
-  - Kubernetes  
+  - microservice
+  - api     
+  - docker  
+  - agile   
+  - scrum   
+  - localization  
+  - ux  
+  - design  
+  - ruby  
+  - rails  
+  - javascript  
+  - java  
+  - nodejs
+  - reactjs  
+  - webpack  
+  - gradle  
+  - ansible  
+  - springboot  
+  - kubernetes  
  
 - **authors** Enter your name in the following format: ["Your name"]. If there is more than one author, use the following format: ["Name 1", "Name 2"]
 
