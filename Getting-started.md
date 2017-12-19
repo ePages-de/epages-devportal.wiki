@@ -66,4 +66,4 @@ To check your file name, use
 $ rake test_files
 ```
 
-7. After your post passed all tests, make a pull request on the **develop** branch. 
+7. After your post passed all tests, make a pull request on the **master** branch. 
