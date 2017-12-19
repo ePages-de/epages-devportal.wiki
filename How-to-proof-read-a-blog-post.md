@@ -1,7 +1,7 @@
 When proof-reading a blog post, consider the following aspects:
 
-* **Pull Request to `develop`**  
-Make sure that the PR is branched from the develop and made to the develop.
+* **Pull Request to `master`**  
+Make sure that the PR is branched from the master and made to the master.
 
 * **SEO-friendly title**  
 Analyze the blog post title for SEO-friendliness.
