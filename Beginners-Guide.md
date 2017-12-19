@@ -112,3 +112,8 @@ Optionally, you can adjust the header image:
 Here's an example of a metadata field: 
 
 ![](https://github.com/ePages-de/epages-devblog/blob/develop/resources/metafield_example_docs.png)
+
+
+6. Click **Create**.
+
+7. Make a pull request on the master branch (if you need help for this, ask Birgit or Christina).
