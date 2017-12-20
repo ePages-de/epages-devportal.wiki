@@ -1,6 +1,6 @@
 In case you need to check a blog post that is not yours, you need to check out the related branch. If you do not check out the branch, you cannot run the tests and render the post.
 
-Follow these step in order to check out a branch (**Note**: this guide is only for SourceTree users):
+Follow these steps in order to check out a branch (**Note**: this guide is only for SourceTree users):
 
 1. Open SourceTree.
 2. Click on **Repository** --> **Repository settings** (at the top of the screen).
