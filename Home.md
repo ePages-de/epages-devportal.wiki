@@ -26,7 +26,7 @@ Explains the usage of Jekyll for bloggers, who are not used to write in Markdown
 [How to deploy live](https://github.com/ePages-de/epages-devblog/wiki/How-to-deploy-live)  
 Gives information about how to deploy a blog post.
 
-[How to check out a branch](https://github.com/ePages-de/epages-devblog/wiki/How-to-check-out-a-branch)  
+[How to check out a remote branch](https://github.com/ePages-de/epages-devblog/wiki/How-to-check-out-a-remote-branch)  
 Explains how to check out a branch in case you need to check a post that is not yours.
 
 [Creating releases](https://github.com/ePages-de/epages-devblog/wiki/Creating-releases)  
