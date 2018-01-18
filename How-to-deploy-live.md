@@ -1,4 +1,4 @@
-1. The author of the post creates a pull request against master.
+1. The author of the post creates a pull request against `master`.
 2. Review the post according to the [guideline](https://github.com/ePages-de/epages-devblog/wiki/How-to-proof-read-a-blog-post).
 3. Check if all tests are passed. If not, figure out what's wrong and fix the errors.
 4. Change the Merge button from `Merge pull request`to `Squash and merge`.
