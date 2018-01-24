@@ -3,9 +3,9 @@ Before you can write your blogpost and get started, you need to follow these ste
 **Only once:**
 
 1. Fork the epages-devblog repository.
-2. Clone the repository.
+2. Clone the forked repository.
 ```
-$ git clone git@github.com:ePages-de/epages-devblog.git
+$ git clone git@github.com:YOUR_USER_NAME/epages-devblog.git
 ```
 3. Install Docker for [Mac](https://www.docker.com/docker-mac) or for [Windows](https://www.docker.com/docker-windows).
 
