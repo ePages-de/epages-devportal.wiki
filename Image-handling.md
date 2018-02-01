@@ -20,7 +20,11 @@ To ensure a consistent and clear structure, every header image needs to have the
 
 ### Where to store your header image
 
-* All header images are saved in one file which is located in `/assets/img/pages/blog/headers`. 
+* Header images are divided into _public_ and _private_ header images.
+
+* _Public_ header images are free stock images you took from Pexels, Pixabay or alike. Store these kind of images in `assets.img.pages.headers.public`.
+
+* _Private_ header images are images you took yourself. Store these kind of images in `assets.img.pages.headers.private`.
 
 * Choose a meaningful title for your header image. Do only use lower case for the title. If you use more than one word for your title, separate the words with a `-`.
 
