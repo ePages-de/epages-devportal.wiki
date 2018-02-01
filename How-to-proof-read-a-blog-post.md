@@ -12,7 +12,7 @@ In the best case, the post will have a green headline score. If not, try to come
 Make sure that the size of the header image is 1700:850.
 
 * **Location of header image.**  
-Make sure that the image is stored in `/assets/img/pages/blog/headers` and is correctly linked in the layout of the post.
+Make sure that the image is correctly stored regarding private/public indication and is correctly linked in the frontmatter of the post.
 
 * **Date of post publication**  
 Make sure that the date of the post (mentioned in the front matter) as well as the date in the file name match.
