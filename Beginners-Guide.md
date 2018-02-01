@@ -92,7 +92,7 @@ To ensure a consistent layout, you need to add metadata.
 
 - **layout** For every blogpost you need to enter _post_
 - **date** Choose the day the blogpost will be published
-- **header_image** Enter the name of the image. Take into account the information concerning [header image handling](https://github.com/ePages-de/epages-devblog/wiki/Header-image-handling)
+- **header_image** Enter the name of the image in the following format: public|private/_image name_._file format_, e.g.: public/jellybears.jpg. Take into account the information concerning [image handling](https://github.com/ePages-de/epages-devblog/wiki/Image-handling)
 - **category** Enter the key of the category that relates best to your post. Choose only ONE category:  
   api-experience: API Experience   
   coding: Coding  
