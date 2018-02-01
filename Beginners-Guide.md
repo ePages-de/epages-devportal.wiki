@@ -4,18 +4,18 @@ If you are not used to Markdown or text editors, you can work with Jekyll. To wo
 
 You need to complete the following steps only once:
 
-1. Fork the epages-devblog repository.
+1. Fork the epages-devportal repository.
 2. Clone the repository.
 ```
-$ git clone git@github.com:ePages-de/epages-devblog.git
+$ git clone git@github.com:ePages-de/epages-devportal.git
 ```
 3. Install Docker for [Mac](https://www.docker.com/docker-mac) or for [Windows](https://www.docker.com/docker-windows).
 
 After you completed these steps, you are ready to write your blog post. You need to perform the following steps every time you want to start/continue writing on your post:
 
-1. Enter the epages-devblog folder
+1. Enter the epages-devportal folder
 ```
-$ cd epages-devblog
+$ cd epages-devportal
 ```
 2. Run the folder with `$ docker-compose up`.  
 
