@@ -34,7 +34,7 @@ Posts, especially those long once, can look tedious and boring without graphical
 
 ### Where to store images
 
-* All header images are saved in one file which is located in `/assets/img/pages/blog/images`. 
+* All images (except of header images) are saved in one file which is located in `/assets/img/pages/blog/images`. 
 
 * Choose a meaningful title for your image. Do only use lower case for the title. If you use more than one word for your title, separate the words with a `-`.
 
