@@ -2,10 +2,10 @@ Before you can write your blogpost and get started, you need to follow these ste
 
 **Only once:**
 
-1. Fork the epages-devblog repository.
+1. Fork the epages-devportal repository.
 2. Clone the forked repository.
 ```
-$ git clone git@github.com:YOUR_USER_NAME/epages-devblog.git
+$ git clone git@github.com:YOUR_USER_NAME/epages-devportal.git
 ```
 3. Install Docker for [Mac](https://www.docker.com/docker-mac) or for [Windows](https://www.docker.com/docker-windows).
 
@@ -18,7 +18,7 @@ For example: 2017-09-12-five-compelling-reasons-why-you-should-care-about-termin
 
 3. Enter the folder
 ```
-$ cd epages-devblog
+$ cd epages-devportal
 ```
 4a. Run the folder with  
 
