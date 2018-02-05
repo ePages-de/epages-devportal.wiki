@@ -5,9 +5,9 @@ If you are not used to Markdown or text editors, you can work with Jekyll. To wo
 You need to complete the following steps only once:
 
 1. Fork the epages-devportal repository.
-2. Clone the repository.
+2. Clone the forked repository.
 ```
-$ git clone git@github.com:ePages-de/epages-devportal.git
+$ git clone git@github.com:YOUR_USER_NAME/epages-devportal.git
 ```
 3. Install Docker for [Mac](https://www.docker.com/docker-mac) or for [Windows](https://www.docker.com/docker-windows).
 
@@ -116,4 +116,4 @@ Here's an example of a metadata field:
 
 6. Click **Create**.
 
-7. Make a pull request on the master branch (if you need help for this, ask Birgit or Christina).
+7. Make a pull request on the master branch (if you need help with this, ask Birgit or Christina).
