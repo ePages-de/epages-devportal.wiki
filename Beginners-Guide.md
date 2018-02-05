@@ -33,7 +33,7 @@ The page for creating a post is separated into three main sections:
 Choose a meaningful and interest arising title.
 
 ### Body section   
-Enter your text in this section. Keep your sentences short for a readable and portable source text. Use one sentence per line.
+Enter your text in this section. Keep your sentences short for a readable and portable source text and write in American English. Use one sentence per line.
 
 ```
 This is the first sentence.
