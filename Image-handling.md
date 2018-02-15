@@ -69,7 +69,7 @@ align="left|center|right"
 add a caption,
 
 ```
-caption="Text"
+caption="Text_Text_Text"
 ```
 
 enable the lightbox view
