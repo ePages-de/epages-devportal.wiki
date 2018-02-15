@@ -143,7 +143,7 @@ align="left|center|right"
 add a caption,
 
 ```
-caption="Text"
+caption="This_is_a_caption"
 ```
 
 enable the lightbox view
