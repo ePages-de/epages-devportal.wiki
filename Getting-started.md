@@ -12,9 +12,9 @@ $ git clone git@github.com:YOUR_USER_NAME/epages-devportal.git
 **Everytime you write a blog post:**  
 
 1. Name your file according to the following structure: `YYYY-MM-DD-the-title-of-your-post.md`  
-For example: 2017-09-12-five-compelling-reasons-why-you-should-care-about-terminology.md   
+For example: 20xx-09-12-five-compelling-reasons-why-you-should-care-about-terminology.md   
 **Note**: Use the date, the post will be published, NOT the date you start writing.
-2. Store your file in `/posts/2018/`.
+2. Store your file in `/posts/20xx/`.
 
 3. Enter the folder
 ```
