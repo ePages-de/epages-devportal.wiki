@@ -18,6 +18,7 @@ The front matter is obligatory for every post. You need to insert it at the begi
   tech-stories: Tech Stories  
   techcomm-and-socialmedia: TechComm & Social Media
   ux-and-design: UX & Design
+
 - **tags** Enter tags, that relate to your post in the following format: ["tag1","tag2"]  
   Every post is unique and can require it's own or special tags. But here is a list of possible tags, to give you a rough idea of how to choose them:
   - microservice
