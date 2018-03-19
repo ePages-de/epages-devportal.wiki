@@ -101,7 +101,8 @@ To ensure a consistent layout, you need to add metadata.
   methods-and-tools: Methods & Tools  
   on-the-job: On the job  
   tech-stories: Tech Stories  
-  techcomm-and-socialmedia: TechComm & Social Media 
+  techcomm-and-socialmedia: TechComm & Social Media   
+  ux-and-design: UX & Design
 - **tags** Enter tags, that relate to your post in the following format: ["tag1","tag2"]
 - **authors** Enter your name in the following format: ["Your name"]. If there is more than one author, use the following format: ["Name 1", "Name 2"]
 
