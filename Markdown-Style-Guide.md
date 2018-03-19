@@ -16,7 +16,7 @@ The front matter is obligatory for every post. You need to insert it at the begi
   methods-and-tools: Methods & Tools  
   on-the-job: On the job  
   tech-stories: Tech Stories  
-  techcomm-and-socialmedia: TechComm & Social Media
+  techcomm-and-socialmedia: TechComm & Social Media  
   ux-and-design: UX & Design
 
 - **tags** Enter tags, that relate to your post in the following format: ["tag1","tag2"]  
