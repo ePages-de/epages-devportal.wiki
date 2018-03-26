@@ -9,7 +9,7 @@ Follow these steps in order to prepare for checking out a branch (**Note**: this
 5. Choose a meaningful name as Remote name, e.g. the name of the branch owner.
 6. To enter the URL/path, follow these steps:
 - Go to the GitHub profile of the branch owner (if you do not know the user name, ask the owner)
-- Go to the personal epages-devblo repo of the branch owner.
+- Go to the personal epages-devblog repo of the branch owner.
 - Click **Clone or download**. 
 - Copy the path.
 - Paste the path into the URL/path field in SourceTree.
