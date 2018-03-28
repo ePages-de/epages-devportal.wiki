@@ -32,3 +32,6 @@ Explains how to check out a branch in case you need to check a post that is not 
 [Creating releases](https://github.com/ePages-de/epages-devportal/wiki/Creating-releases)  
 Explains how to create a release.
 
+## Logos
+
+On the [Logos](https://github.com/ePages-de/epages-devportal/wiki/Logos) page you get information about where to find our logos and which size and format they have.
