@@ -1,4 +1,4 @@
-In this repo you can find the following logos in `assets.img.logos`:
+In the devportal folder you can find the following logos in `assets.img.logos`:
  
 **devs-logo**  
 
