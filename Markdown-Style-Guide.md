@@ -202,6 +202,23 @@ end
 {% endhighlight %}
 ```
 
+or 
+
+<pre>
+    <code>
+        ```ruby
+            # some syntax highlighted Ruby code
+            module MyModule
+              class MyClass
+                def initialize(name)
+                  @name = name
+                end
+              end
+            end
+        ```
+    </code>
+</pre>
+
 ## Embedded Tweets
 
 If you want to include a Tweet in your blogpost enter
