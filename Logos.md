@@ -42,12 +42,13 @@ Some of the logos are used on specific pages or for specific accounts. These are
 
 | File name                   | Application area                  |
 |-----------------------------|-----------------------------------|
-| devs-logo-epagesdevs        | GitHub Account ePages-de          |
-| devs-logo-epagesdevs-round  | Twitter Account epagesdevs        |
-| devs-logo-epagesdevs-round  | ePages Developers Youtube channel |
-| logo_developer_portal_white | ePages DevPortal                  |
-| logo_epages_white           | ePages DevPortal                  |
-| devs-logo                   | ePages DevPortal - Jobs Page      |
+| devs-logo-epagesdevs        | [GitHub Account ePages GmbH](https://github.com/ePages-de)         |
+| devs-logo-epagesdevs-round  | [Twitter Account ePages Developers](https://twitter.com/epagesdevs)      |
+| devs-logo-epagesdevs-round  | [YouTube Channel ePages Developers](https://www.youtube.com/channel/UCI5hX9kgUGFnYpfxZYxlP0Q)|
+| logo_developer_portal_white | [ePages DevPortal](https://developer.epages.com/)                  |
+| logo_epages_white           | [ePages DevPortal](https://developer.epages.com/)                  |
+| devs-logo                   | [ePages DevPortal - Jobs Page](https://developer.epages.com/devjobs/)      |
+| logo_epages                 | [Babeljs user](https://new.babeljs.io/users)      |
 
 If you come up with any other use case, contact us and we will figure out which logo should be used. 
 
