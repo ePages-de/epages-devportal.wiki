@@ -78,7 +78,7 @@ enable the lightbox view
 lightbox
 ```
 
-and enable a circle view (e.g. for avatar images)
+and enable a circle view (e.g. for avatar images). Note: You need to add a square image for the circle view.  
 
 ```
 circle
