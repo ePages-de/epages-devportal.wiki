@@ -90,10 +90,14 @@ To ensure a consistent layout, you need to add metadata.
 1. Click _New metadata field_ 
 2. Enter the bold part of the following list in the first small textbox instead of _New field_. Enter the the related text in the second larger textbox. Add _New metadata field_ for every list item. 
 
-- **layout** For every blogpost you need to enter _post_
-- **date** Choose the day the blogpost will be published
-- **header_image** Enter the name of the image in the following format: public|private/_image name_._file format_, e.g.: public/jellybears.jpg. Take into account the information concerning [image handling](https://github.com/ePages-de/epages-devblog/wiki/Image-handling)
-- **category** Enter the key of the category that relates best to your post. Choose only ONE category:  
+- **layout**    
+For every blogpost you need to enter _post_
+- **date**   
+Choose the day the blogpost will be published
+- **header_image**    
+Enter the name of the image in the following format: public|private/_image name_._file format_, e.g.: public/jellybears.jpg. Take into account the information concerning [image handling](https://github.com/ePages-de/epages-devblog/wiki/Image-handling)
+- **category**    
+Enter the key of the category that relates best to your post. Choose only ONE category:  
   api-experience: API Experience   
   coding: Coding  
   events: Events  
@@ -103,12 +107,18 @@ To ensure a consistent layout, you need to add metadata.
   tech-stories: Tech Stories  
   techcomm-and-socialmedia: TechComm & Social Media   
   ux-and-design: UX & Design
-- **tags** Enter tags, that relate to your post in the following format: ["tag1","tag2"]
-- **authors** Enter your name in the following format: ["Your name"]. If there is more than one author, use the following format: ["Name 1", "Name 2"]
+- **tags**    
+Enter tags, that relate to your post in the following format: ["tag1","tag2"]
+- **authors**    
+Enter your name in the following format: ["Your name"]. If there is more than one author, use the following format: ["Name 1", "Name 2"]
+- **about_authors**    
+Enter your author id of the author YAML file in the following format: ["id"]. If there is more than one author, use the following format: ["id 1", "id 2"].
 
 Optionally, you can adjust the header image:
-- **header_position** Define which part of the image is shown in the header of your post. The default setting is center but you can also choose bottom or top.
-- **header_overlay** If you chose a light image, the white title is hard to read. Thus, you can darken the header image by adding _true_.
+- **header_position**    
+Define which part of the image is shown in the header of your post. The default setting is center but you can also choose bottom or top.
+- **header_overlay**    
+If you chose a light image, the white title is hard to read. Thus, you can darken the header image by adding _true_.
 
 Here's an example of a metadata field: 
 
