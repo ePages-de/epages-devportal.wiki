@@ -2,7 +2,7 @@ You can use Markdown to get a great formatted output in return of a plain text. 
 
 ## Front Matter
 
-The front matter is obligatory for every post. You need to insert it at the begin of your post. It contains the following information: 
+The front matter is obligatory for every post. You need to insert it at the beginning of your post. It contains the following information: 
 
 - **layout** For every blogpost you need to enter _post_
 - **title** Choose a meaningful and interest arising title
@@ -42,6 +42,9 @@ The front matter is obligatory for every post. You need to insert it at the begi
   - kubernetes  
  
 - **authors** Enter your name in the following format: ["Your name"]. If there is more than one author, use the following format: ["Name 1", "Name 2"]
+
+- **about_authors** Enter your author id of the author YAML file in the following format: ["id"]. If there is more than one author, use the following format: ["id 1", "id 2"]. 
+
 
 Optionally, you can adjust the header image:
 - **header_position** Define which part of the image is shown in the header of your post. The default setting is center but you can also choose bottom or top.
