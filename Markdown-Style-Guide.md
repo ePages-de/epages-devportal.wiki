@@ -61,6 +61,7 @@ header_overlay: true
 category: techcomm-and-socialmedia
 tags: ["agile"]
 authors: ["Birgit", "Christina"]
+about_authors: ["bbader","cgebken"]
 ---
 ```
 
