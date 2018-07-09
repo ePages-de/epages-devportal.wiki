@@ -43,7 +43,7 @@ The front matter is obligatory for every post. You need to insert it at the begi
  
 - **authors** Enter your name in the following format: ["Your name"]. If there is more than one author, use the following format: ["Name 1", "Name 2"]
 
-- **about_authors** Enter your author id of the author YAML file in the following format: ["id"]. If there is more than one author, use the following format: ["id 1", "id 2"]. 
+- **about_authors** Enter your author id of the [author YAML file](https://github.com/ePages-de/epages-devportal/wiki/Authors-YAML-file) in the following format: ["id"]. If there is more than one author, use the following format: ["id 1", "id 2"]. 
 
 
 Optionally, you can adjust the header image:
