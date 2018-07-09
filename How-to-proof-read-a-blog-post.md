@@ -28,4 +28,7 @@ Make sure that the post in general is rendered correctly, i.e. that the the post
 * **Markdown Style Guide**  
 In general, ensure that these [guidelines](https://github.com/ePages-de/epages-devblog/wiki/Markdown-Style-Guide) are applied.
 
+* **About the author section**    
+Make sure that there is a YAML file entry for the author and that the id is correctly included in the front matter. Furthermore, you need to ensure that you have as many authors as author ids. You cannot enter two author names but only add one author id. 
+
 
