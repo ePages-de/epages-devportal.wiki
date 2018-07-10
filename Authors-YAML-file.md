@@ -16,7 +16,7 @@ The `full_name` and the `description` are closely connected to each other. The `
 
      You can decide what exactly you'd like to write in this section. But try to stick to the ones we already 
      have: Start with some information on your position, and then give some insights into your passions and 
-     interests. We do not want to work with senior/junior titles here, so please use a general description of your position.
+     interests. We do not want to work with senior/junior titles here, so use a general description of your position.
 
 * **image**   
 This image will be displayed as an avatar next to your `full_name` and the `description`. Upload an image of yourself, e.g. the one from the `Department and Members` page, or a private one in `assets.img.pages.blog.authors`. Use your `id` as image name.   
