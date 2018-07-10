@@ -12,9 +12,9 @@ The name will be displayed on the top of the post. In most of the cases, it is o
 This is where you enter your full name. It will be displayed in the "About the author section".
 
 * **description**    
-The `full_name` and the `description` are closely connected to each other. The `full_name` starts the sentence and the `description` continues it. So start with lower case. 
-You can decide what exactly you want to write in this section. But try to stick to the ones we already have. Start with further information on your position. Afterwards, you can give some insights in your passions and interests.
+The `full_name` and the `description` are closely connected to each other. The `full_name` starts the sentence and the `description` continues it. So start your description with lower case. 
+You can decide what exactly you'd like to write in this section. But try to stick to the ones we already have: Start with some information on your position, and then give some insights into your passions and interests.
 
 * **image**   
-This image will be displayed as an avatar next to your `full_name` and the `description`. It would be great if you upload an image of yourself, e.g. the ones from the `Department and Members` page or private ones. If you don't feel comfortable with an image of yourself, you can use our avatar image.
-Upload your image in `assets.img.pages.blog.authors`. Use your `id` as image name. If you'd like to use the avatar, enter `avatar_male.jpg` for the male one, and `avatar_female.jpg` for the female one.
+This image will be displayed as an avatar next to your `full_name` and the `description`. Upload an image of yourself, e.g. the one from the `Department and Members` page, or a private one in `assets.img.pages.blog.authors`. Use your `id` as image name.
+If you don't feel comfortable with an image of yourself, you can use our avatar image by entering `avatar_male.jpg` for the male one, and `avatar_female.jpg` for the female one.
