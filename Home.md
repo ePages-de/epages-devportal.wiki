@@ -12,6 +12,9 @@ Explains the first required steps. Get information about e.g. Docker, how to ren
 [Markdown Style Guide](https://github.com/ePages-de/epages-devportal/wiki/Markdown-Style-Guide)     
 Gives information about how to write in Markdown. Shows possible features and ways to implement e.g. images, videos and tweets.
 
+[Authors YAML file](https://github.com/ePages-de/epages-devportal/wiki/Authors-YAML-file)    
+Gives information on the YAML file we use for the "About the author" section.
+
 [Image handling](https://github.com/ePages-de/epages-devportal/wiki/Image-handling)  
 Explains how to choose images, how to edit and where to store them.
 
