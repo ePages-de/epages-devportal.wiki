@@ -21,7 +21,7 @@ The `full_name` and the `description` are closely connected to each other. The `
 * **image**   
 This image will be displayed as an avatar next to your `full_name` and the `description`. Upload an image of yourself, e.g. the one from the `Department and Members` page, or a private one in `assets.img.pages.blog.authors`. Use your `id` as image name.   
         
-     ℹ️ Please make sure to upload a square image (e.g. 600x600).
+     ℹ️ Make sure to upload a square image (e.g. 600x600).
 
      If you don't feel comfortable with an image of yourself, you can use our avatar image by entering 
      `avatar_male.jpg` for the male one, and `avatar_female.jpg` for the female one.
