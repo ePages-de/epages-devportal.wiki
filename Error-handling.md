@@ -34,5 +34,5 @@ The errors below are all connected to links you added to your post.
 | Where                       | What                                        | How to fix it     |
 |-----------------------------|---------------------------------------------|-------------------|
 | Internal URLs               | ./<file-path> -> Linking to an internal URL. Use relative path          | For links to the DevPortal, use the relative link. The relative link start after `developer.epages.com`. This means instead of `https://developer.epages.com/blog/` you only use `/blog/`.  |
-| External URLs               | ./<file-path> -> Linking to an external URL without using {:target="_blank"}       | To ensure that external links open in a different window, add `{:target="_blank"}` at the end of each absolute link. E.g.: `https://github.com/ePages-de/epages-devblog){:target="_blank"}`.
+| External URLs               | ./<file-path> -> Linking to an external URL without using {:target="_blank"}       | To ensure that external links open in a different window, add `{:target="_blank"}` at the end of each absolute link. E.g.: `[Git repository](https://github.com/ePages-de/epages-devblog){:target="_blank"}`.
 
