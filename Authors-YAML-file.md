@@ -3,7 +3,7 @@ For the "About the author" section at the end of each post, we collect all neces
 The file is sorted alphabetically by author id. Only one entry per author is needed. This entry contains the following information:
 
 * **id**    
-The id consists of the first letter of your first name and your whole last name. It is used to match your YAML file entry to the posts you write. That's why you also need to add your id in the [front matter](https://github.com/ePages-de/epages-devportal/wiki/Markdown-Style-Guide). 
+The ID consists of the first letter of your first name and your whole last name. It is used to match your YAML file entry to the posts you write. That's why you also need to add your ID in the [front matter](https://github.com/ePages-de/epages-devportal/wiki/Markdown-Style-Guide). 
 
 * **name**    
 The name will be displayed on the top of the post. In most of the cases, it is only your first name. But if there are more people with your first name in the company, you need to enter the first letter of your last name and a dot.
