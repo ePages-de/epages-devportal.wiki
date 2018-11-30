@@ -1,6 +1,6 @@
 For the "About the author" section at the end of each post, we collect all necessary information in a YAML file. You can find the `authors.yaml` file here: `_data`.   
 
-The file is sorted alphabetically by author id. Only one entry per author is needed. This entry contains the following information:
+The file is sorted alphabetically by author ID. Only one entry per author is needed. This entry contains the following information:
 
 * **id**    
 The ID consists of the first letter of your first name and your whole last name. It is used to match your YAML file entry to the posts you write. That's why you also need to add your ID in the [front matter](https://github.com/ePages-de/epages-devportal/wiki/Markdown-Style-Guide). 
