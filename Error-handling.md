@@ -4,7 +4,9 @@ Let's start with a small reminder. This is how to run all tests:
 $ rake test
 ```
 
-In the best case, you will never get an error when checking your blog post and all tests pass. But in case you do get errors, here are some ideas and guidelines how to fix them.
+If you need more background on this and the purpose of the tests, have a look at our [Getting started](https://github.com/ePages-de/epages-devportal/wiki/Getting-started).
+
+In the best case, you will never get an error when running this test and checking your blog post and all tests pass. But in case you do get errors, here are some ideas and guidelines how to fix them.
 
 ### Front matter
 
@@ -29,9 +31,19 @@ The errors below are all connected to the entries you need to make in the [front
 
 ## Links
 
-The errors below are all connected to links you added to your post. 
+The errors below are all connected to links you've  added to your post. 
 
 | Where                       | What                                        | How to fix it     |
 |-----------------------------|---------------------------------------------|-------------------|
 | Internal URLs               | ./<file-path> -> Linking to an internal URL. Use relative path          | For links to the DevPortal, use the relative link. The relative link start after `developer.epages.com`. This means instead of `https://developer.epages.com/blog/` you only use `/blog/`.  |
 | External URLs               | ./<file-path> -> Linking to an external URL without using {:target="_blank"}       | To ensure that external links open in a different window, add `{:target="_blank"}` at the end of each absolute link. E.g.: `[Git repository](https://github.com/ePages-de/epages-devblog){:target="_blank"}`.
+
+## Formatting
+
+| Where                       | What                                        | How to fix it     |
+|-----------------------------|---------------------------------------------|-------------------|
+| Line ending                 | ./<file-path> -> Found windows line ending (CRLF)| Only the Unix line ending format is supported. Change the settings in your text editor or adapt the line endings.          |
+| Line ending                 | ./<file-path> -> Found old Macintosh line ending (LF)     | Only the Unix line ending format is supported. Change the settings in your text editor or adapt the line endings.   |
+| Trailing whitespace         | ./<file-path> -> Found trailing whitespaces | You've ended at least one line with a space or tab. Delete this space or tab so that you end with a "non whitespace" character, such as a punctuation character, number or letter.  |
+| Indentation                 | ./<file-path> -> Contains tabs in indentation   |  Do not indent your text with tabs. Instead, convert these tabs into spaces. 1 tab = 2 spaces.          |
+| File name                   | ./<file-path> -> Filenames must only contain lower case letters, numbers, dashes, underscores or points            | Adapt the name of your file so that it only contains lower case letters, numbers, dashes, underscores, or points. If you have already pushed a file to GitHub that contains a capital letter, execute `git mv <old name> <new name>` to delete the capital letter. E.g. `git mv 2018-11-29-We-Love-Board-Games.md 2018-11-29-we-love-board-games.md`         |
