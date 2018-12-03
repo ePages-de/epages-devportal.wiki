@@ -6,7 +6,7 @@ $ rake test
 
 If you need more background on this and the purpose of the tests, have a look at our [Getting started](https://github.com/ePages-de/epages-devportal/wiki/Getting-started).
 
-In the best case, you will never get an error when running this test and checking your blog post and all tests pass. But in case you do get errors, here are some ideas and guidelines how to fix them.
+In the best case, you will never get an error when running this test and checking your blog post. But in case you do get errors, here are some ideas and guidelines how to fix them.
 
 ### Front matter
 
