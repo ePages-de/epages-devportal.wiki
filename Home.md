@@ -24,6 +24,9 @@ Gives information about what to keep in mind when proof-reading a blog post.
 [Beginners guide](https://github.com/ePages-de/epages-devportal/wiki/Beginners-Guide)  
 Explains the usage of Jekyll for bloggers, who are not used to write in Markdown.
 
+[Error handling](https://github.com/ePages-de/epages-devportal/wiki/Error-handling)   
+Gives information about errors that could appear when checking your post and the respective fixes.
+
 ## For Admins
 
 [How to deploy live](https://github.com/ePages-de/epages-devportal/wiki/How-to-deploy-live)  
