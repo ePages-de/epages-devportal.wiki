@@ -33,7 +33,7 @@ The errors below are all connected to the entries you need to make in the [front
 
 | Where                       | What                                        | How to fix it     |
 |-----------------------------|---------------------------------------------|-------------------|
-| Internal URLs               | ./<file-path> -> Linking to an internal URL. Use relative path          | For links to the DevPortal, use the relative link. The relative link start after `developer.epages.com`. That means instead of `https://developer.epages.com/blog/`, only use `/blog/`.  |
+| Internal URLs               | ./<file-path> -> Linking to an internal URL. Use relative path          | For links to the DevPortal, use the relative link. The relative link starts after `developer.epages.com`. That means instead of `https://developer.epages.com/blog/`, only use `/blog/`.  |
 | External URLs               | ./<file-path> -> Linking to an external URL without using {:target="_blank"}       | To ensure that external links are opened in a new tab, add `{:target="_blank"}` at the end of each absolute link. E.g.: `[Git repository](https://github.com/ePages-de/epages-devblog){:target="_blank"}`.
 
 ## Formatting
