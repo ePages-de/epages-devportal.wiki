@@ -35,16 +35,22 @@ $ docker-compose up -d
 If Docker is already open, just enter: 
 ```
 $ docker-compose exec --privileged jekyll rake test
-$ docker-compose down
 ```
 
 Go to `http://localhost:4000/` to preview your blogpost. To speed everything up, only the blog post of the previous and the current month were built. 
 
-4b. If you do not work in Docker and want to render your post, run 
+Once you're done with everything and like to stop Docker, enter:
+```
+$ docker-compose down
+```
+
+4b. If you do have Ruby installed, and thus, do not need to work in Docker run 
 
 ```
 $ jekyll serve
 ```
+
+Your post is now rendered. Go to `http://localhost:4000/` to preview your post. 
 
 If you already edited the date in the front matter according to the future publication date, you need to run 
 
