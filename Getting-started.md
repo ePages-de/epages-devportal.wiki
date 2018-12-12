@@ -58,7 +58,7 @@ If you already edited the date in the front matter according to the future publi
 $ jekyll serve --future
 ```
 
-6. Check if your post passes all tests by using
+6. After rendering your post, you should also check whether all tests pass. If you work with Docker, you need to have Docker running while doing so (see step 3. & 4a.). Run
 
 ```
 $ rake test
