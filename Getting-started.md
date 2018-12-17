@@ -36,7 +36,8 @@ $ docker-compose exec --privileged jekyll rake test
 
 If some tests fail, these [error handling guidelines](https://github.com/ePages-de/epages-devportal/wiki/Error-handling) might help.
 
-Once you're done with everything (render your post, check if all tests pass), and like to stop Docker, enter:
+You can stop Docker at any time, by running
+
 ```
 $ docker-compose down
 ```
