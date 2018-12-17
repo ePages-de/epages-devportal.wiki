@@ -1,6 +1,6 @@
 Before you can write your blogpost and get started, you first need to follow some steps. If needed, you can ask Birgit or Christina for help at any time.
 
-**Only once:**
+## Only once:
 
 1. Fork the epages-devportal repository.
 2. Clone the forked repository.
@@ -9,7 +9,7 @@ $ git clone git@github.com:YOUR_USER_NAME/epages-devportal.git
 ```
 3. If you don't have Ruby installed on your device, install Docker for [Mac](https://www.docker.com/docker-mac) or for [Windows](https://www.docker.com/docker-windows). Otherwise, you'll be just fine with Ruby.
 
-**Everytime you write a blog post:**  
+## Everytime you write a blog post:  
 
 1. Create a dedicated branch for your blog post. This way you can keep a good overview in your project and you can separate different tasks. 
 2. Name your file according to the following structure: `YYYY-MM-DD-the-title-of-your-post.md`  
