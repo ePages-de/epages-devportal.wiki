@@ -292,12 +292,12 @@ If you'd like to use an emoji, open [Emojipedia](https://emojipedia.org/) or any
 
 You can include standalone formulas and inline formulas in your blog post.
 
-Standalone formulas
+**Standalone formulas**
 ```
 \\[ formula \\] e.g. \\[ x = {-b \pm \sqrt{b^2-4ac} \over 2a} \\]
 ```
 
-Inline formulas
+**Inline formulas**
 ```
 \\( formula \\) e.g. \\( x = {-b \pm \sqrt{b^2-4ac} \over 2a} \\)
 ```
