@@ -96,6 +96,16 @@ This is the second sentence.
 This is the third sentence.
 ```
 
+## Highlighting
+
+You can highlight parts of your texts using 
+
+**bold** `**bold**`  
+
+or  
+
+_italics_ `_italics_`
+
 ## Links
 
 Write your sentence naturally, then go back and wrap the most appropriate phrases with the link. Do not title your links as "link" or "here". Use the following format: ``` [text](link)``` .
@@ -276,14 +286,18 @@ We support two different types of lists:
 
 ## Emojis
 
-If you want to use an emoji, open [Emojipedia](https://emojipedia.org/) or any other website with emojis. Search for the emoji you want to use. Copy the emoji and paste it directly into your blog post. 
+If you'd like to use an emoji, open [Emojipedia](https://emojipedia.org/) or any other website with emojis. Search for the emoji you'd like to use. Copy the emoji and paste it directly into your blog post. 
 
-## Highlighting
+## Formulas
 
-You can highlight parts of your texts using 
+You can include standalone formulas and inline formulas in your blog post.
 
-**bold** `**bold**`  
+Standalone formulas
+```
+\\[ formula \\] e.g. \\[ x = {-b \pm \sqrt{b^2-4ac} \over 2a} \\]
+```
 
-or  
-
-_italics_ `_italics_`
+Inline formulas
+```
+\\( formula \\) e.g. \\( x = {-b \pm \sqrt{b^2-4ac} \over 2a} \\)
+```
