@@ -284,6 +284,12 @@ We support two different types of lists:
 * This is the second list item
 * This is the third list item
 
+## Quotes 
+
+If you'd like to mark a sentence as a quote, enter > before that sentence.
+
+`> I like the interaction and to discuss about approaches on how to solve things.`
+
 ## Emojis
 
 If you'd like to use an emoji, open [Emojipedia](https://emojipedia.org/) or any other website with emojis. Search for the emoji you'd like to use. Copy the emoji and paste it directly into your blog post. 
