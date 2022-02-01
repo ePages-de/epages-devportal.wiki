@@ -21,9 +21,6 @@ Explains how to choose images, how to edit and where to store them.
 [How to proof-read a blog post](https://github.com/ePages-de/epages-devportal/wiki/How-to-proof-read-a-blog-post)  
 Gives information about what to keep in mind when proof-reading a blog post.
 
-[Beginners guide](https://github.com/ePages-de/epages-devportal/wiki/Beginners-Guide)  
-Explains the usage of Jekyll for bloggers, who are not used to write in Markdown.
-
 [Error handling](https://github.com/ePages-de/epages-devportal/wiki/Error-handling)   
 Gives information about errors that could appear when checking your post and the respective fixes.
 
